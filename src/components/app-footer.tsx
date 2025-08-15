@@ -1,4 +1,4 @@
-import { appConfig } from '@/config/app'
+// import { appConfig } from '@/config/app'
 // import { ModeToggle } from './mode-toggle'
 
 export function AppFooter() {
