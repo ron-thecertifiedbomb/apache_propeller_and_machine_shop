@@ -1,19 +1,17 @@
-import { PageHeader, PageHeaderHeading } from "@/components/page-header";
-import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { AppHero } from "@/components/app-hero";
+import { AppServicesOverview } from "@/components/app-servicesoverview";
+import { AppContactSection } from "@/components/app-contentsection";
+
 
 export default function Dashboard() {
     return (
         <>
-            <PageHeader>
-                <PageHeaderHeading>Dashboard</PageHeaderHeading>
-            </PageHeader>
-            <Card>
-                <CardHeader>
-                    <CardTitle>
-                        React Vite Shadcn UI Starter</CardTitle>
-                    <CardDescription>React + Vite + TypeScript template for building apps with shadcn/ui.</CardDescription>
-                </CardHeader>
-            </Card>
+
+            <AppHero />
+            <AppServicesOverview />
+            <AppContactSection />
         </>
-    )
+
+
+    );
 }

@@ -11,7 +11,7 @@ type AppConfigType = {
 }
 
 export const appConfig: AppConfigType = {
-  name: import.meta.env.VITE_APP_NAME ?? "Apache Propeller and Machine Shop",
+  name: import.meta.env.VITE_APP_NAME ?? "APRMS",
   github: {
     title: "apache_propeller_and_machine_shop",
     url: "https://github.com/ron-thecertifiedbomb/react-vite-shadcn-ui-starter",

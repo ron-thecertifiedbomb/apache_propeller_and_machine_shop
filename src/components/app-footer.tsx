@@ -11,7 +11,7 @@ export function AppFooter() {
                     href="tel:+15551234567"
                     className="font-medium underline underline-offset-4"
                 >
-                    (555) 123-4567
+                    09182084851
                 </a>
                 .
             </p>

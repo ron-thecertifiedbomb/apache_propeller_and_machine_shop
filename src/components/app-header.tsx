@@ -22,7 +22,7 @@ export function AppHeader() {
 
     return (
         <header className="bg-background sticky top-0 z-50 ">
-            <div className="w-full max-w-[1300px] mx-auto flex items-center gap-2 h-14 px-4 md:px-8 border-b">
+            <div className="w-full max-w-7xl  mx-auto flex items-center gap-2 h-14 px-4 md:px-8 border-b">
                 <div className='flex items-center gap-2 md:gap-0'>
                     <AppSidebar />
                     <Link to="/">
@@ -102,10 +102,10 @@ export function AppHeader() {
                                 <Button
                                     variant='ghost'
                                     className='relative h-8 w-8 rounded-full cursor-pointer ml-2'>
-                                    <Avatar className="hidden md:h-8 md:w-8 md:flex">
+                                    {/* <Avatar className="hidden md:h-8 md:w-8 md:flex">
                                         <AvatarImage src={baseUrl + '/avatars/lizardinteractive.png'} alt='lizardinteractive' />
                                         <AvatarFallback className="rounded-lg">SC</AvatarFallback>
-                                    </Avatar>
+                                    </Avatar> */}
                                 </Button>
                             </DropdownMenuTrigger>
                             <DropdownMenuContent className='w-56' align='end' forceMount>

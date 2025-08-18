@@ -1,12 +1,13 @@
-import { appConfig } from "@/config/app"
-
+import { baseUrl } from "@/config/app"
+import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar'
 export function AppLogo() {
     return (
         <div className='flex items-center gap-2'>
-            {/* <svg viewBox="0 0 24 24" className='size-6 fill-gray-900 dark:fill-gray-50'>
-                <rect x="2" y="2" width="20" height="20" rx="7" />
-            </svg> */}
-            <span className="font-semibold text-nowrap">{appConfig.name}</span>
+          {/* <ModeToggle/> */}
+            <Avatar className="hidden md:h-8 md:w-8 md:flex">
+                <AvatarImage src={baseUrl + '/avatars/lizardinteractive.png'} alt='lizardinteractive' />
+                <AvatarFallback className="rounded-lg">SC</AvatarFallback>
+            </Avatar>
         </div>
     )
 }
